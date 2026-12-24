@@ -19,7 +19,7 @@ Read this file before any work. Product context: `PROJECT_CONTEXT.md`. Ops incid
 - `src/lib/` — `data/` (typed JSON loaders: models, providers, benchmarks), `arena.ts`, `benchmark-keys.ts`, `search-params.ts`, `pricing-state.ts`, `use-sortable.ts`, `export.ts`, `value.ts`, `utils.ts` (cn + price formatting), `site.ts`, `guides.ts`, `seo/jsonld.tsx`
 - `src/content/guides/` — MDX guides (frontmatter: title, description, publishedAt)
 - `data/models/` — one JSON per model (13 files); `data/providers/` — one per provider (10 files); `data/meta/benchmarks.json` — arena snapshot meta/caveats/offTheBoards; `data/schemas/` — zod schemas
-- `scripts/validate-data.ts` — zod + cross-file validation; `scripts/bots/update-prices.ts` — STUB, changes nothing
+- `scripts/validate-data.ts` — zod + cross-file validation; `scripts/bots/update-prices.ts` — reads official pricing pages; a new model needs its page spelling in `SOURCE_IDS`
 - `.github/workflows/` — `ci.yml` (lint/typecheck/validate/build), `deploy-rc.yml`, `deploy-prod.yml`, `deploy-preview.yml` (Vercel CLI), `update-prices.yml` (weekly), `tg-bot.yml` (Telegram → issues)
 - `vercel.json` — `X-Robots-Tag: noindex` headers for `*.vercel.app` and `rc.no-way.dev`
 

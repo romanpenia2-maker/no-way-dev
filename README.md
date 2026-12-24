@@ -70,7 +70,7 @@ API: `POST /api/detect` (`{kind, text? | imageBase64?}`, zod-validated, in-memor
 
 - `.github/workflows/ci.yml` — lint + typecheck + validate-data + build on PRs and pushes to `main`.
 - Vercel deploys run from Actions via CLI (`vercel build` + `vercel deploy --prebuilt`): `rc` → rc.no-way.dev, `main` → no-way.dev, PRs → previews. Vercel Git integration is off by design (`docs/adr/0001-vercel-cli-not-git-integration.md`).
-- `update-prices.yml` — weekly price bot (currently a stub; opens a PR when data changes).
+- `update-prices.yml` — weekly price bot (reads official pricing pages, opens a PR when data changes).
 - `tg-bot.yml` — polls Telegram, turns owner messages into GitHub issues.
 
 ## Contributing
