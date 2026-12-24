@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import { GripBoard } from "@/components/grip-board";
-import { getBundledGripEntries } from "@/lib/data/grip";
-import { GRIP_ENTRIES_RAW_URL } from "@/lib/grip";
+import { getGripEntries } from "@/lib/data/grip";
 import { breadcrumbJsonLd, JsonLd } from "@/lib/seo/jsonld";
 import { site } from "@/lib/site";
-import { gripEntriesSchema, type GripEntry } from "@data/schemas/grip.schema";
 
 export const metadata: Metadata = {
   title: "Grip Strength Leaderboard — who squeezes hardest",
@@ -13,27 +11,8 @@ export const metadata: Metadata = {
   alternates: { canonical: "/grip" },
 };
 
-/**
- * Live entries come from raw.githubusercontent.com (revalidated every 60s) so
- * submissions land without a redeploy; the bundled copy is the fallback.
- */
-async function getEntries(): Promise<GripEntry[]> {
-  try {
-    // 5s cap: a slow raw.githubusercontent.com must not stall prerender/ISR —
-    // the bundled snapshot is a perfectly good fallback.
-    const res = await fetch(GRIP_ENTRIES_RAW_URL, {
-      next: { revalidate: 60 },
-      signal: AbortSignal.timeout(5000),
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return gripEntriesSchema.parse(await res.json());
-  } catch {
-    return getBundledGripEntries();
-  }
-}
-
 export default async function GripPage() {
-  const entries = await getEntries();
+  const entries = await getGripEntries();
 
   return (
     <div className="w-full px-4 py-12 sm:px-6 lg:px-12">
@@ -64,8 +43,8 @@ export default async function GripPage() {
           Grip strength
         </h1>
         <p className="text-[15px] leading-7 text-ink2">
-          Who squeezes hardest. Name, kilograms on the dynamometer, and the photo to prove it — add your own
-          result below.
+          Who squeezes hardest. Name, kilograms on the dynamometer, and the photo to prove it. Open anyone to see
+          the photo full size, or add your own result below.
         </p>
       </div>
 
