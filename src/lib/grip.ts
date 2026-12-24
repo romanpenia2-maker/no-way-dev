@@ -1,3 +1,4 @@
+import type { GripEntry } from "@data/schemas/grip.schema";
 import { site } from "@/lib/site";
 
 /**
@@ -32,4 +33,9 @@ export function formatGripDate(iso: string): string {
     day: "numeric",
     timeZone: "UTC",
   });
+}
+
+/** Leaderboard order: strongest first, ties go to the earlier result. */
+export function byKgDesc(a: GripEntry, b: GripEntry): number {
+  return b.kg - a.kg || a.createdAt.localeCompare(b.createdAt);
 }

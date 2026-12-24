@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useRef, useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
@@ -13,7 +14,7 @@ import {
   GRIP_NAME_MIN,
   type GripEntry,
 } from "@data/schemas/grip.schema";
-import { formatGripDate, formatKg, gripPhotoUrl } from "@/lib/grip";
+import { byKgDesc, formatGripDate, formatKg, gripPhotoUrl } from "@/lib/grip";
 import { cn } from "@/lib/utils";
 
 /** Max photo edge (px) and size budget before upload — enforced client-side. */
@@ -45,10 +46,6 @@ async function preparePhoto(file: File): Promise<string> {
   return dataUrl;
 }
 
-function byKgDesc(a: GripEntry, b: GripEntry): number {
-  return b.kg - a.kg || a.createdAt.localeCompare(b.createdAt);
-}
-
 function Leaderboard({ entries }: { entries: GripEntry[] }) {
   if (entries.length === 0) {
     return (
@@ -75,7 +72,7 @@ function Leaderboard({ entries }: { entries: GripEntry[] }) {
         </TableHeader>
         <TableBody>
           {entries.map((e, i) => (
-            <TableRow key={e.id} className="row-fade">
+            <TableRow key={e.id} className="row-fade relative">
               <TableCell>
                 {i < 3 ? (
                   <span className="inline-flex h-7 w-7 items-center justify-center bg-ink font-mono text-sm font-bold text-paper nums">
@@ -103,7 +100,16 @@ function Leaderboard({ entries }: { entries: GripEntry[] }) {
                 )}
               </TableCell>
               <TableCell>
-                <span className={cn("font-semibold", i < 3 && "font-bold")}>{e.name}</span>
+                {/* after:inset-0 stretches the link over the whole row, photo included */}
+                <Link
+                  href={`/grip/${e.id}`}
+                  className={cn(
+                    "font-semibold underline decoration-line underline-offset-4 after:absolute after:inset-0 after:content-['']",
+                    i < 3 && "font-bold",
+                  )}
+                >
+                  {e.name}
+                </Link>
                 {e.source === "photo-ai" ? (
                   <Badge variant="secondary" className="ml-2 align-middle" title="Kilograms were read off the photo by AI">
                     AI-read
