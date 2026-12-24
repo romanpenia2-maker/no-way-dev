@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Badge } from "@/components/ui/badge";
 import { Card } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import { getComparisonsFor } from "@/lib/comparisons";
 import { getAllModels, getCheapestEntry, getModel } from "@/lib/data/models";
 import { ARENA_CATEGORY_ORDER, getBenchmarksMeta, getEmptyBenchmarkNotes } from "@/lib/data/benchmarks";
 import { getProvider } from "@/lib/data/providers";
@@ -38,6 +39,7 @@ export default async function ModelPage({ params }: Props) {
   if (!model) notFound();
 
   const cheapest = getCheapestEntry(model);
+  const comparisons = getComparisonsFor(model.slug);
   const arenaMeta = getBenchmarksMeta();
   const emptyBenchmarkNote = getEmptyBenchmarkNotes()[model.slug];
   const arenaEntries = ARENA_CATEGORY_ORDER.flatMap((cat) => {
@@ -277,6 +279,23 @@ export default async function ModelPage({ params }: Props) {
               ) : null}
             </div>
           )}
+        </section>
+      ) : null}
+
+      {comparisons.length > 0 ? (
+        <section className="mb-8">
+          <h2 className="mb-4 font-display text-2xl font-bold uppercase leading-[0.94] tracking-[-0.02em]">
+            Compare {model.name}
+          </h2>
+          <ul className="grid gap-x-8 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
+            {comparisons.map((c) => (
+              <li key={c.slug}>
+                <Link href={`/compare/${c.slug}`} className="block py-1.5 text-sm underline-offset-4 hover:underline">
+                  {c.a.name} vs {c.b.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
       ) : null}
 

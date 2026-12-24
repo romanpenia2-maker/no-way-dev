@@ -1,5 +1,7 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { CompareExplorer, type CompareModel, type CompareScenario } from "@/components/compare-explorer";
+import { getAllComparisons } from "@/lib/comparisons";
 import { ARENA_CATEGORY_ORDER, getBenchmarksMeta } from "@/lib/data/benchmarks";
 import { getAllModels, getCheapestEntry } from "@/lib/data/models";
 import { getProviderName } from "@/lib/data/providers";
@@ -17,7 +19,7 @@ interface Props {
 // a "use client" module, so its value exports compile to client-reference
 // proxies in this server component (slice(0, proxy) silently yields []).
 const MAX_COMPARE_SLUGS = 4;
-const DEFAULT_COMPARE_COUNT = 2;
+const DEFAULT_COMPARE = ["claude-opus-5-6", "gpt-6-3-astra"];
 
 function parseSlugs(raw: string | undefined): string[] {
   if (!raw) return [];
@@ -92,14 +94,12 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
 
 export default async function ComparePage({ searchParams }: Props) {
   const sp = await searchParams;
-  // Prefill with the first two models from the dataset so the page is useful
+  // Prefill with two current flagships so the page is useful
   // with zero clicks. An explicit (even empty) ?models= param always wins —
   // that is how the explorer signals "user unselected everything".
   const slugs =
     first(sp.models) === undefined
-      ? getAllModels()
-          .slice(0, DEFAULT_COMPARE_COUNT)
-          .map((m) => m.slug)
+      ? DEFAULT_COMPARE
       : parseSlugs(first(sp.models));
   const scenario = parseScenario(sp);
   const models = buildCompareModels(slugs, scenario);
@@ -145,6 +145,21 @@ export default async function ComparePage({ searchParams }: Props) {
       </div>
 
       <CompareExplorer models={models} picker={picker} arenaLabels={arenaLabels} scenario={scenario} />
+
+      <section className="mt-12">
+        <h2 className="mb-4 font-display text-2xl font-bold uppercase leading-[0.94] tracking-[-0.02em]">
+          Popular comparisons
+        </h2>
+        <ul className="grid gap-x-8 gap-y-1 sm:grid-cols-2 lg:grid-cols-3">
+          {getAllComparisons().map((c) => (
+            <li key={c.slug}>
+              <Link href={`/compare/${c.slug}`} className="block py-1.5 text-sm underline-offset-4 hover:underline">
+                {c.a.name} vs {c.b.name}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
     </div>
   );
 }
