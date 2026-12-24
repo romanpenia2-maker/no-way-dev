@@ -1,0 +1,32 @@
+{
+  "slug": "deepseek-v4-1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "provider": "deepseek",
+  "releasedAt": "2026-09-10",
+  "status": "ga",
+  "context": {
+    "tokens": 1000000,
+    "maxOutput": 384000
+  },
+  "pricing": [
+    {
+      "provider": "deepseek",
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.6,
+      "cachedInputPer1M": 0.003,
+      "note": "OFF-PEAK rates; PEAK (01:00–04:00, 06:00–10:00 UTC, Mon–Fri except Chinese public holidays) is 2x: $0.30/$1.20, cache-hit $0.006. Model version DeepSeek-V4.1-Flash-1214",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": true,
+  "license": "MIT",
+  "lastVerifiedAt": "2026-12-24"
+}

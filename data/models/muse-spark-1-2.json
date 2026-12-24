@@ -14,9 +14,8 @@
       "inputPer1M": 1.25,
       "outputPer1M": 4.25,
       "cachedInputPer1M": 0.15,
-      "note": "public preview, US-only; Contributor tier (trains on your data): $0.10/$0.20, cached $0.002",
-      "updatedAt": "2026-08-19",
-      "sourceUrl": "https://dev.meta.ai"
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://dev.meta.ai/docs/pricing"
     }
   ],
   "capabilities": [
@@ -27,7 +26,7 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-08-19",
+  "lastVerifiedAt": "2026-12-24",
   "arena": {
     "text": {
       "elo": 1498,

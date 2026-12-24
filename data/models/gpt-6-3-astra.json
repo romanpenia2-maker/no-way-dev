@@ -1,0 +1,32 @@
+{
+  "slug": "gpt-6-3-astra",
+  "name": "GPT-6.3 Astra",
+  "provider": "openai",
+  "releasedAt": "2026-12-11",
+  "status": "ga",
+  "context": {
+    "tokens": 1050000,
+    "maxOutput": 128000
+  },
+  "pricing": [
+    {
+      "provider": "openai",
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.4,
+      "note": ">272K input tokens: whole request billed at 2x input/cache and 1.5x output",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "audio",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

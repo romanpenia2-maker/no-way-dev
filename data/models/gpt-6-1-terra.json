@@ -1,0 +1,31 @@
+{
+  "slug": "gpt-6-1-terra",
+  "name": "GPT-6.1 Terra",
+  "provider": "openai",
+  "releasedAt": "2026-10-26",
+  "status": "ga",
+  "context": {
+    "tokens": 1050000,
+    "maxOutput": 128000
+  },
+  "pricing": [
+    {
+      "provider": "openai",
+      "inputPer1M": 1,
+      "outputPer1M": 5,
+      "cachedInputPer1M": 0.05,
+      "note": ">272K input tokens: whole request billed at 2x input/cache and 1.5x output",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

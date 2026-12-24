@@ -1,0 +1,31 @@
+{
+  "slug": "gemini-helium",
+  "name": "Gemini Helium",
+  "provider": "google",
+  "releasedAt": "2026-12-18",
+  "status": "ga",
+  "context": {
+    "tokens": 1048576
+  },
+  "pricing": [
+    {
+      "provider": "google",
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "cachedInputPer1M": 0.075,
+      "note": "Implicit caching only",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "audio",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

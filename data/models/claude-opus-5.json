@@ -15,13 +15,19 @@
       "outputPer1M": 25,
       "cachedInputPer1M": 0.5,
       "note": "Fast mode (research preview): $10/$50; batch $2.50/$12.50",
-      "updatedAt": "2026-08-19",
+      "updatedAt": "2026-12-24",
       "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
     }
   ],
-  "capabilities": ["text", "vision", "tools", "json-mode", "reasoning"],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-08-19",
+  "lastVerifiedAt": "2026-12-24",
   "arena": {
     "text": {
       "elo": 1493,

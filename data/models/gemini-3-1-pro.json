@@ -5,21 +5,29 @@
   "releasedAt": "2026-02-19",
   "status": "preview",
   "context": {
-    "tokens": 2000000
+    "tokens": 1048576
   },
   "pricing": [
     {
       "provider": "google",
       "inputPer1M": 2,
       "outputPer1M": 12,
-      "note": ">200K prompts: $4/$18; cached-input price unverified",
-      "updatedAt": "2026-08-19",
+      "cachedInputPer1M": 0.2,
+      "note": ">200K prompts: $4/$18",
+      "updatedAt": "2026-12-24",
       "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
     }
   ],
-  "capabilities": ["text", "vision", "audio", "tools", "json-mode", "reasoning"],
+  "capabilities": [
+    "text",
+    "vision",
+    "audio",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-08-19",
+  "lastVerifiedAt": "2026-12-24",
   "arena": {
     "text": {
       "elo": 1486,

@@ -14,7 +14,7 @@
       "inputPer1M": 10,
       "outputPer1M": 50,
       "cachedInputPer1M": 1,
-      "updatedAt": "2026-08-19",
+      "updatedAt": "2026-12-24",
       "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
     }
   ],
@@ -26,7 +26,7 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-08-19",
+  "lastVerifiedAt": "2026-12-24",
   "arena": {
     "text": {
       "elo": 1506,

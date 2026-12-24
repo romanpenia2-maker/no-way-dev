@@ -1,0 +1,31 @@
+{
+  "slug": "gemini-4-neon",
+  "name": "Gemini 4 Neon",
+  "provider": "google",
+  "releasedAt": "2026-11-18",
+  "status": "ga",
+  "context": {
+    "tokens": 1048576
+  },
+  "pricing": [
+    {
+      "provider": "google",
+      "inputPer1M": 3,
+      "outputPer1M": 15,
+      "cachedInputPer1M": 0.15,
+      "note": "Implicit caching only",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "audio",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}
