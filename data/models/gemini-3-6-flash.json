@@ -13,8 +13,8 @@
       "inputPer1M": 1.5,
       "outputPer1M": 7.5,
       "cachedInputPer1M": 0.15,
-      "note": "promo price $0.75/$3.75 (cached $0.075) likely until Dec 31, 2026 — attribution probable, not guaranteed",
-      "updatedAt": "2026-08-19",
+      "note": "standard rate from Jan 1, 2027; promo $0.75/$3.75 (cached $0.075) runs through Dec 31, 2026",
+      "updatedAt": "2026-12-24",
       "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
     }
   ],
@@ -27,7 +27,7 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-08-19",
+  "lastVerifiedAt": "2026-12-24",
   "arena": {
     "text": {
       "elo": 1484,

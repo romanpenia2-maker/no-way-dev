@@ -1,0 +1,30 @@
+{
+  "slug": "kimi-k3-1-pro",
+  "name": "Kimi K3.1 Pro",
+  "provider": "moonshot",
+  "releasedAt": "2026-10-23",
+  "status": "ga",
+  "context": {
+    "tokens": 1048576
+  },
+  "pricing": [
+    {
+      "provider": "moonshot",
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 0.2,
+      "note": "Highspeed variant: $4/$20, cached $0.20",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": true,
+  "lastVerifiedAt": "2026-12-24"
+}

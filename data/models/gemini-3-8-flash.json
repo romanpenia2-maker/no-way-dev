@@ -1,0 +1,31 @@
+{
+  "slug": "gemini-3-8-flash",
+  "name": "Gemini 3.8 Flash",
+  "provider": "google",
+  "releasedAt": "2026-09-02",
+  "status": "ga",
+  "context": {
+    "tokens": 1048576
+  },
+  "pricing": [
+    {
+      "provider": "google",
+      "inputPer1M": 1.5,
+      "outputPer1M": 7.5,
+      "cachedInputPer1M": 0.15,
+      "note": "standard rate from Jan 1, 2027; promo $0.75/$3.75 (cached $0.075) runs through Dec 31, 2026",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "audio",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

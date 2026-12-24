@@ -1,0 +1,30 @@
+{
+  "slug": "mistral-5-flash",
+  "name": "Mistral 5 Flash",
+  "provider": "mistral",
+  "releasedAt": "2026-12-17",
+  "status": "preview",
+  "context": {
+    "tokens": 1048576
+  },
+  "pricing": [
+    {
+      "provider": "mistral",
+      "inputPer1M": 0.21,
+      "outputPer1M": 0.6,
+      "cachedInputPer1M": 0.025,
+      "note": "public preview; EU/regional inference +10%",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://mistral.ai/pricing/api"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

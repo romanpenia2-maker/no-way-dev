@@ -1,0 +1,30 @@
+{
+  "slug": "claude-sonnet-5-6",
+  "name": "Claude Sonnet 5.6",
+  "provider": "anthropic",
+  "releasedAt": "2026-12-21",
+  "status": "ga",
+  "context": {
+    "tokens": 1000000,
+    "maxOutput": 128000
+  },
+  "pricing": [
+    {
+      "provider": "anthropic",
+      "inputPer1M": 2,
+      "outputPer1M": 10,
+      "cachedInputPer1M": 0.1,
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

@@ -13,13 +13,17 @@
       "inputPer1M": 1.4,
       "outputPer1M": 4.4,
       "cachedInputPer1M": 0.26,
-      "note": "weights promised ~2 weeks after launch after safety review; GLM-5.2 is MIT",
-      "updatedAt": "2026-08-19",
+      "updatedAt": "2026-12-24",
       "sourceUrl": "https://docs.z.ai/guides/overview/pricing"
     }
   ],
-  "capabilities": ["text", "tools", "json-mode", "reasoning"],
-  "openWeights": false,
-  "lastVerifiedAt": "2026-08-19",
+  "capabilities": [
+    "text",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": true,
+  "lastVerifiedAt": "2026-12-24",
   "benchmarks": []
 }

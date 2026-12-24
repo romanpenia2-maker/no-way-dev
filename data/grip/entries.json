@@ -35,8 +35,40 @@
     "id": "gmt7an1cc8ezy",
     "name": "Alex Syhomlin",
     "kg": 56.7,
+    "photoPath": "data/grip/photos/gmt7an1cc8ezy.jpg",
     "createdAt": "2026-08-24T13:50:32.076Z",
+    "source": "photo-ai"
+  },
+  {
+    "id": "gmtsiwdcjarcv",
+    "name": "Vlad",
+    "kg": 49.5,
+    "photoPath": "data/grip/photos/gmtsiwdcjarcv.jpg",
+    "createdAt": "2026-09-08T10:24:54.163Z",
+    "source": "photo-ai"
+  },
+  {
+    "id": "gmtwnmazbou03",
+    "name": "Evhenii",
+    "kg": 46.3,
+    "photoPath": "data/grip/photos/gmtwnmazbou03.jpg",
+    "createdAt": "2026-09-11T07:48:07.319Z",
+    "source": "photo-ai"
+  },
+  {
+    "id": "gmu715adsvovs",
+    "name": "Slava",
+    "kg": 59.8,
+    "photoPath": "data/grip/photos/gmu715adsvovs.jpg",
+    "createdAt": "2026-09-18T14:04:29.776Z",
+    "source": "photo-ai"
+  },
+  {
+    "id": "gmvfcrtinjums",
+    "name": "Ilia",
+    "kg": 45.2,
+    "createdAt": "2026-10-19T14:31:48.527Z",
     "source": "photo-ai",
-    "photoPath": "data/grip/photos/gmt7an1cc8ezy.jpg"
+    "photoPath": "data/grip/photos/gmvfcrtinjums.jpg"
   }
 ]

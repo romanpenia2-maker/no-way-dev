@@ -4,6 +4,7 @@ import { site } from "@/lib/site";
 const links = [
   { href: "/pricing", label: "Pricing" },
   { href: "/models", label: "Models" },
+  { href: "/compare", label: "Compare" },
   { href: "/calculators/cost", label: "Cost Calculator" },
   { href: "/ai-detector", label: "AI Detector" },
   { href: "/guides", label: "Guides" },
@@ -51,7 +52,7 @@ export function Footer() {
           <span>
             © {new Date().getFullYear()} {site.name} · dataset CC BY-SA · not sponsored
           </span>
-          <span className="font-bold text-ink">sample data — verify on official pages</span>
+          <span className="font-bold text-ink">always confirm on the official page</span>
         </div>
       </div>
     </footer>

@@ -1,0 +1,29 @@
+{
+  "slug": "qwen4-max",
+  "name": "Qwen4-Max",
+  "provider": "alibaba",
+  "releasedAt": "2026-11-16",
+  "status": "ga",
+  "context": {
+    "tokens": 1000000
+  },
+  "pricing": [
+    {
+      "provider": "alibaba",
+      "inputPer1M": 1.5,
+      "outputPer1M": 4.5,
+      "note": "International (Singapore) rate; Global deployment: $1.413/$4.24",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

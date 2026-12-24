@@ -1,0 +1,30 @@
+{
+  "slug": "claude-fable-5-2",
+  "name": "Claude Fable 5.2",
+  "provider": "anthropic",
+  "releasedAt": "2026-11-09",
+  "status": "ga",
+  "context": {
+    "tokens": 1000000,
+    "maxOutput": 128000
+  },
+  "pricing": [
+    {
+      "provider": "anthropic",
+      "inputPer1M": 8,
+      "outputPer1M": 40,
+      "cachedInputPer1M": 0.2,
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

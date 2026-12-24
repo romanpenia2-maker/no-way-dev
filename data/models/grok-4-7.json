@@ -1,0 +1,30 @@
+{
+  "slug": "grok-4-7",
+  "name": "Grok 4.7",
+  "provider": "xai",
+  "releasedAt": "2026-09-21",
+  "status": "ga",
+  "context": {
+    "tokens": 500000
+  },
+  "pricing": [
+    {
+      "provider": "xai",
+      "inputPer1M": 2,
+      "outputPer1M": 6,
+      "cachedInputPer1M": 0.5,
+      "note": "≥200K prompt: whole request billed $4/$12, cached $1",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://docs.x.ai/docs/models"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

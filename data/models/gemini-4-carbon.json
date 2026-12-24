@@ -1,0 +1,31 @@
+{
+  "slug": "gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "provider": "google",
+  "releasedAt": "2026-11-10",
+  "status": "ga",
+  "context": {
+    "tokens": 1048576
+  },
+  "pricing": [
+    {
+      "provider": "google",
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cachedInputPer1M": 0.2,
+      "note": "Implicit caching only",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "audio",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}

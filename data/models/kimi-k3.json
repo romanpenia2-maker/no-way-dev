@@ -14,8 +14,8 @@
       "outputPer1M": 15,
       "cachedInputPer1M": 0.3,
       "note": "2.8T MoE, largest open-weight model; Together AI lists identical rates",
-      "updatedAt": "2026-08-19",
-      "sourceUrl": "https://platform.moonshot.ai/docs/pricing/chat"
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://platform.kimi.ai/docs/pricing/chat"
     }
   ],
   "capabilities": [
@@ -26,7 +26,7 @@
   ],
   "openWeights": true,
   "license": "Kimi K3 License (MIT-based; attribution required above 100M MAU or $20M/mo revenue)",
-  "lastVerifiedAt": "2026-08-19",
+  "lastVerifiedAt": "2026-12-24",
   "arena": {
     "text": {
       "elo": 1489,

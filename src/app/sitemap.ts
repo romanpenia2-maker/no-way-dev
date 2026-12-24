@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { getAllComparisons } from "@/lib/comparisons";
 import { getAllModels } from "@/lib/data/models";
 import { getAllGuides } from "@/lib/guides";
 import { site } from "@/lib/site";
@@ -17,6 +18,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  const comparisons = getAllComparisons().map((c) => ({
+    url: `${site.url}/compare/${c.slug}`,
+    lastModified: c.a.lastVerifiedAt > c.b.lastVerifiedAt ? c.a.lastVerifiedAt : c.b.lastVerifiedAt,
+    changeFrequency: "weekly" as const,
+    priority: 0.7,
+  }));
+
   const guides = getAllGuides().map((g) => ({
     url: `${site.url}/guides/${g.slug}`,
     lastModified: g.frontmatter.publishedAt,
@@ -24,5 +32,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticPages, ...models, ...guides];
+  return [...staticPages, ...models, ...comparisons, ...guides];
 }

@@ -13,13 +13,20 @@
       "inputPer1M": 5,
       "outputPer1M": 30,
       "cachedInputPer1M": 0.5,
-      "updatedAt": "2026-08-19",
-      "sourceUrl": "https://platform.openai.com/docs/pricing"
+      "note": ">272K input tokens: whole request billed at 2x input/cache and 1.5x output",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://developers.openai.com/api/docs/pricing"
     }
   ],
-  "capabilities": ["text", "vision", "tools", "json-mode", "reasoning"],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-08-19",
+  "lastVerifiedAt": "2026-12-24",
   "arena": {
     "text": {
       "elo": 1481,

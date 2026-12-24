@@ -12,11 +12,17 @@
       "provider": "mistral",
       "inputPer1M": 1.5,
       "outputPer1M": 7.5,
+      "note": "no longer listed on Mistral's price page (checked Dec 24, 2026) — last known rate",
       "updatedAt": "2026-08-19",
       "sourceUrl": "https://mistral.ai/pricing"
     }
   ],
-  "capabilities": ["text", "vision", "tools", "json-mode"],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode"
+  ],
   "openWeights": true,
   "license": "modified MIT",
   "lastVerifiedAt": "2026-08-19",

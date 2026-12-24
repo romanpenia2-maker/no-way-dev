@@ -14,13 +14,19 @@
       "outputPer1M": 6,
       "cachedInputPer1M": 0.5,
       "note": "≥200K prompt: whole request billed $4/$12, cached $1",
-      "updatedAt": "2026-08-19",
+      "updatedAt": "2026-12-24",
       "sourceUrl": "https://docs.x.ai/docs/models"
     }
   ],
-  "capabilities": ["text", "vision", "tools", "json-mode", "reasoning"],
+  "capabilities": [
+    "text",
+    "vision",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-08-19",
+  "lastVerifiedAt": "2026-12-24",
   "arena": {
     "webdev": {
       "elo": 1631,

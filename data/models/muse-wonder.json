@@ -1,0 +1,31 @@
+{
+  "slug": "muse-wonder",
+  "name": "Muse Wonder",
+  "provider": "meta",
+  "releasedAt": "2026-10-12",
+  "status": "preview",
+  "context": {
+    "tokens": 1048576
+  },
+  "pricing": [
+    {
+      "provider": "meta",
+      "inputPer1M": 4,
+      "outputPer1M": 20,
+      "cachedInputPer1M": 0.2,
+      "note": "preview; API model ID muse-wonder-1.0",
+      "updatedAt": "2026-12-24",
+      "sourceUrl": "https://dev.meta.ai/docs/pricing"
+    }
+  ],
+  "capabilities": [
+    "text",
+    "vision",
+    "audio",
+    "tools",
+    "json-mode",
+    "reasoning"
+  ],
+  "openWeights": false,
+  "lastVerifiedAt": "2026-12-24"
+}
