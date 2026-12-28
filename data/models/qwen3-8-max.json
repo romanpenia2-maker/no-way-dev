@@ -14,7 +14,7 @@
       "outputPer1M": 6,
       "cachedInputPer1M": 0.25,
       "note": "International (Singapore) rate; 2.4T MoE, ~95B active, weights published as Qwen3.8-2.4T-A95B",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
     }
   ],
@@ -26,7 +26,7 @@
     "reasoning"
   ],
   "openWeights": true,
-  "lastVerifiedAt": "2026-12-24",
+  "lastVerifiedAt": "2026-12-28",
   "arena": {
     "text": {
       "elo": 1491,

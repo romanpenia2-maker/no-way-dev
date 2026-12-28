@@ -14,7 +14,7 @@
       "outputPer1M": 20,
       "cachedInputPer1M": 0.2,
       "note": "preview; API model ID muse-wonder-1.0",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "sourceUrl": "https://dev.meta.ai/docs/pricing"
     }
   ],
@@ -27,5 +27,5 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-12-24"
+  "lastVerifiedAt": "2026-12-28"
 }

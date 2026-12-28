@@ -14,7 +14,7 @@
       "inputPer1M": 8,
       "outputPer1M": 40,
       "cachedInputPer1M": 0.2,
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "sourceUrl": "https://platform.claude.com/docs/en/about-claude/pricing"
     }
   ],
@@ -26,5 +26,5 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-12-24"
+  "lastVerifiedAt": "2026-12-28"
 }
