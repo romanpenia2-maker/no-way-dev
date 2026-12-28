@@ -14,7 +14,7 @@
       "outputPer1M": 6,
       "cachedInputPer1M": 0.5,
       "note": "≥200K prompt: whole request billed $4/$12, cached $1",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "sourceUrl": "https://docs.x.ai/docs/models"
     }
   ],
@@ -26,5 +26,5 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-12-24"
+  "lastVerifiedAt": "2026-12-28"
 }

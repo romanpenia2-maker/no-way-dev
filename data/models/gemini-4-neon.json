@@ -14,7 +14,7 @@
       "outputPer1M": 15,
       "cachedInputPer1M": 0.15,
       "note": "Implicit caching only",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "sourceUrl": "https://ai.google.dev/gemini-api/docs/pricing"
     }
   ],
@@ -27,5 +27,5 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-12-24"
+  "lastVerifiedAt": "2026-12-28"
 }

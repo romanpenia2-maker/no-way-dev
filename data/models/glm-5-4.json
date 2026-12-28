@@ -14,7 +14,7 @@
       "inputPer1M": 1.4,
       "outputPer1M": 4.4,
       "cachedInputPer1M": 0.26,
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "sourceUrl": "https://docs.z.ai/guides/overview/pricing"
     }
   ],
@@ -26,5 +26,5 @@
     "reasoning"
   ],
   "openWeights": true,
-  "lastVerifiedAt": "2026-12-24"
+  "lastVerifiedAt": "2026-12-28"
 }

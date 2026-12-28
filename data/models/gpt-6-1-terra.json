@@ -15,7 +15,7 @@
       "outputPer1M": 5,
       "cachedInputPer1M": 0.05,
       "note": ">272K input tokens: whole request billed at 2x input/cache and 1.5x output",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "sourceUrl": "https://developers.openai.com/api/docs/pricing"
     }
   ],
@@ -27,5 +27,5 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-12-24"
+  "lastVerifiedAt": "2026-12-28"
 }

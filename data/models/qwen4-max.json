@@ -13,7 +13,7 @@
       "inputPer1M": 1.5,
       "outputPer1M": 4.5,
       "note": "International (Singapore) rate; Global deployment: $1.413/$4.24",
-      "updatedAt": "2026-12-24",
+      "updatedAt": "2026-12-28",
       "sourceUrl": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
     }
   ],
@@ -25,5 +25,5 @@
     "reasoning"
   ],
   "openWeights": false,
-  "lastVerifiedAt": "2026-12-24"
+  "lastVerifiedAt": "2026-12-28"
 }
